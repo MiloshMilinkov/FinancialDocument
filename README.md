@@ -1,3 +1,8 @@
+# Financial Document API
+
+> **⚠️ View only — not open source.**
+> This code is public for viewing only. Copying, modifying, deploying, redistributing or reusing any part of it (code, design, texts or branding), or using it to train AI models, is not allowed without written permission. See [LICENSE](LICENSE).
+
 🌐 Introduction to .NET C# Web API Project:
 
 The goal of this project was to develop a new .NET C# Web API endpoint that allows clients to retrieve financial documents within a suite of applications used for submitting tax returns. 
@@ -12,3 +17,11 @@ The goal of this project was to develop a new .NET C# Web API endpoint that allo
 📄 For an in-depth look into the project, look into the document: 'Financial Document Retrieval API'.
 
 ---
+
+## License
+
+Copyright © 2024-2026 Miloš Milinkov. All rights reserved.
+
+This project is proprietary and **not** open source. No licence is granted to use, copy, modify, deploy or distribute it. See [LICENSE](LICENSE) for the full terms. For permission requests, contact milos300399@gmail.com.
+
+Security issues: see [SECURITY.md](SECURITY.md).
