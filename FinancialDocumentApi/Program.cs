@@ -11,7 +11,6 @@ using FinancialDocumentApi.Services.Interfaces;
 using Infrastructure.Data;
 using Infrastructure.Repository;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.OpenApi.Writers;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -48,7 +47,11 @@ builder.Services.AddControllers()
         {
             options.JsonSerializerOptions.DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull;
         });
-builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
+// AutoMapper 15+ is commercially licensed. Supply the key through configuration
+// (user-secrets or the AutoMapper__LicenseKey environment variable), never in source.
+builder.Services.AddAutoMapper(
+    cfg => cfg.LicenseKey = builder.Configuration["AutoMapper:LicenseKey"],
+    typeof(Program).Assembly);
 
 var app = builder.Build();
 

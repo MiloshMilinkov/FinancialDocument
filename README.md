@@ -16,6 +16,12 @@ The goal of this project was to develop a new .NET C# Web API endpoint that allo
 
 📄 For an in-depth look into the project, look into the document: 'Financial Document Retrieval API'.
 
+## Running it
+
+Requires the .NET 10 SDK. Run `dotnet run --project FinancialDocumentApi`.
+
+AutoMapper 15+ is commercially licensed. Without a key it logs a warning, which is fine for development. For production, set the key through configuration, for example `dotnet user-secrets set "AutoMapper:LicenseKey" "<key>" --project FinancialDocumentApi` or the `AutoMapper__LicenseKey` environment variable.
+
 ---
 
 ## License
